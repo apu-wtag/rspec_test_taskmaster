@@ -58,7 +58,7 @@ group :development do
   gem "web-console"
 end
 group :development, :test do
-  gem "rspec-rails", "~> 6.0"
+  gem "rspec-rails", "~> 8.0"
   gem "capybara"
   gem "factory_bot_rails"
   gem "faker"
