@@ -1,0 +1,236 @@
+{
+  "RSpec": {
+    "coverage": {
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/helpers/application_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/helpers/projects_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/helpers/sessions_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/helpers/tasks_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/helpers/users_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/controllers/users_controller.rb": {
+        "lines": [
+          1,
+          1,
+          1,
+          null,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          null,
+          0,
+          null,
+          null,
+          null,
+          1,
+          null,
+          1,
+          1,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/controllers/application_controller.rb": {
+        "lines": [
+          1,
+          null,
+          1,
+          1,
+          1,
+          1,
+          20,
+          null,
+          1,
+          11,
+          null,
+          1,
+          6,
+          null,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/models/user.rb": {
+        "lines": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/models/application_record.rb": {
+        "lines": [
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/controllers/projects_controller.rb": {
+        "lines": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          null,
+          null,
+          1,
+          null,
+          null,
+          1,
+          1,
+          null,
+          null,
+          1,
+          1,
+          1,
+          1,
+          null,
+          0,
+          null,
+          null,
+          null,
+          1,
+          null,
+          null,
+          1,
+          null,
+          null,
+          1,
+          null,
+          1,
+          1,
+          2,
+          2,
+          null,
+          1,
+          1,
+          null,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/models/project.rb": {
+        "lines": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/models/task.rb": {
+        "lines": [
+          1,
+          1,
+          1,
+          1,
+          null,
+          1,
+          0,
+          null,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/controllers/tasks_controller.rb": {
+        "lines": [
+          1,
+          1,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          null,
+          0,
+          null,
+          null,
+          null,
+          1,
+          null,
+          1,
+          1,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/controllers/sessions_controller.rb": {
+        "lines": [
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/jobs/application_job.rb": {
+        "lines": [
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/arnabpurkaystha/RubymineProjects/rspec_test_taskmaster/app/mailers/application_mailer.rb": {
+        "lines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      }
+    },
+    "timestamp": 1756984816
+  }
+}
